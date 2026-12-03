@@ -1,0 +1,4 @@
+# Duas "ilhas": {A,B} e {C,D}
+4 2 ND
+A B 1
+C D 1

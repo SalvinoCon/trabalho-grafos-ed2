@@ -1,0 +1,10 @@
+cenario,V,E,memoria_grafo_mb,tempo_leitura_ms
+uniforme,1000,3000,0.50,58.8
+uniforme,10000,30000,5.34,117.8
+uniforme,50000,150000,27.42,399.2
+variado,1000,3000,0.54,8.7
+variado,10000,30000,5.38,95.3
+variado,50000,150000,27.46,337.2
+cadeia,1000,999,0.26,0.9
+cadeia,10000,9999,2.58,26.3
+cadeia,50000,49999,13.63,91.3

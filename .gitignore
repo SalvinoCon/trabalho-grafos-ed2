@@ -1,0 +1,6 @@
+out/
+dados/benchmark/
+*.class
+.idea/
+.vscode/
+*.iml

@@ -1,0 +1,6 @@
+# Grafo direcionado pequeno: A->B->C->D, atalho caro A->C
+4 4 D
+A B 2
+A C 7
+B C 1
+C D 3
